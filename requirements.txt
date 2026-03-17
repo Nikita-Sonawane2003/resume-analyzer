@@ -5,3 +5,4 @@ matplotlib
 plotly
 nltk
 scikit-learn
+PyPDF2
